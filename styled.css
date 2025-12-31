@@ -1,0 +1,202 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+}
+
+body {
+    background: #f0f2f5;
+    overflow: hidden;
+}
+
+/* Screens */
+.screen {
+    display: none;
+    width: 100%;
+    height: 100vh;
+    padding: 2rem;
+    text-align: center;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* Content Box */
+.content-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    margin-top: 6%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    background: #3498db;
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    margin-top: 1.2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2980b9;
+}
+
+/* Floating Buttons */
+.floating-buttons {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.float-btn {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.float-btn svg {
+    fill: white;
+}
+
+.float-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Button Colors */
+.driver-btn {
+    background: #34495e;
+}
+
+.insta-btn {
+    background: #e1306c;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+}
+
+/* Form */
+.form-group {
+    text-align: left;
+    margin-bottom: 1.4rem;
+}
+
+.form-group label {
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.9rem;
+    margin-top: 0.4rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+/* Map Screen */
+#map-screen {
+    padding: 0;
+}
+
+.map-header {
+    background: #3498db;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+.map-container {
+    display: flex;
+    height: calc(100vh - 70px);
+}
+
+/* Sidebar */
+.bus-sidebar {
+    width: 30%;
+    background: white;
+    padding: 1rem;
+    border-right: 2px solid #eee;
+    overflow-y: auto;
+}
+
+.bus-sidebar h4 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.bus-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bus-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 1rem;
+    border: none;
+    background: #f8f8f8;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 1rem;
+}
+
+.bus-item:hover {
+    background: #e6e6e6;
+}
+
+.bus-icon {
+    font-size: 1.6rem;
+}
+
+/* MAP */
+#map {
+    width: 70%;
+    height: 100%;
+}
+
+/* Small Screens */
+@media (max-width: 768px) {
+    .map-container {
+        flex-direction: column;
+    }
+
+    .bus-sidebar {
+        width: 100%;
+        height: 200px;
+        border-right: none;
+        border-bottom: 3px solid #eee;
+    }
+
+    #map {
+        width: 100%;
+        height: calc(100vh - 270px);
+    }
+}
